@@ -1,0 +1,95 @@
+/* Custom CSS */
+main {
+  min-height: 80vh;
+}
+
+h1 {
+  font-size: 1.8rem;
+  padding: 1rem 0;
+}
+
+h2 {
+  font-size: 1.4rem;
+  padding: 0.5rem 0;
+}
+
+h3 {
+  padding: 1rem 0;
+}
+
+.rating span {
+  margin: 0.1rem;
+}
+
+.product-image-gallery .thumbnail {
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: border 0.2s;
+}
+
+.product-image-gallery .active-thumbnail {
+  border: 2px solid #28a745;
+}
+
+/* Cart Badge */
+.badge {
+  padding-left: 9px;
+  padding-right: 9px;
+  border-radius: 9px;
+}
+
+/* Support Ticket Styles */
+.message-bubble {
+  padding: 10px 15px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  max-width: 80%;
+}
+
+.customer-message {
+  background-color: #f1f1f1;
+  align-self: flex-start;
+}
+
+.support-message {
+  background-color: #007bff;
+  color: white;
+  align-self: flex-end;
+}
+
+.messages-container {
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  overflow-y: auto;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+
+/* Filter Box */
+.filter-box {
+  background-color: #f8f9fa;
+}
+
+/* Footer Styles */
+footer {
+  background-color: #343a40;
+  color: #fff;
+  padding: 2rem 0;
+  margin-top: 3rem;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #17a2b8;
+}
+
+.social-icons a {
+  font-size: 1.5rem;
+  margin-right: 1rem;
+}
